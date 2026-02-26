@@ -1,0 +1,239 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../layouts/Header.astro";
+import { Image } from "astro:assets";
+import { routes } from "../config/routes";
+import logo from "../assets/images/logo.png";
+import about1 from "../assets/images/about-1.png";
+import blog1 from "../assets/images/post-blog-1.png";
+import blog2 from "../assets/images/post-blog-2.png";
+import mision from "../assets/images/mision.png";
+import vision from "../assets/images/vision.png";
+---
+
+<Layout
+  title="Sobre mí"
+  description="Profesora de Hatha Yoga Holístico Integral y Pilates en Gijón. Formación internacional y enfoque consciente del movimiento."
+>
+  <div class="sub-banner-section">
+    <Header />
+    <!-- SUB BANNER SECTION -->
+    <section class="banner-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="banner-section-content">
+              <h1 data-aos="fade-up">Sobre mí</h1>
+              <p data-aos="fade-right">
+                Más de once años de trayectoria en la enseñanza del Yoga y el
+                movimiento consciente, con formación internacional y una
+                práctica basada en el rigor y la autenticidad.
+              </p>
+              <div class="btn_wrapper">
+                <span class="sub_home_span">Inicio </span>
+                <i class="fa-solid fa-angles-right" aria-hidden="true"></i>
+                <span class="sub_span"> Sobre mí</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="banner_left_top_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_left_bottom_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_top_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_bottom_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section class="aboutus_section py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Imagen -->
+        <div class="col-lg-6 col-md-6 col-sm-12">
+          <div class="aboutus_image text-center">
+            <figure class="mb-0">
+              <Image
+                src={about1}
+                alt="Beatriz · Profesora de Yoga en Gijón"
+                class="img-about"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <!-- Contenido -->
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="fade-right">
+          <div class="aboutus_content px-lg-4">
+            <h5 class="mb-2">Sobre mí</h5>
+            <h2 class="mb-4">Formación sólida y práctica consciente</h2>
+
+            <p>
+              Soy Beatriz, profesora de Hatha Yoga Holístico Integral con más de
+              once años de trayectoria en la enseñanza y en constante formación.
+            </p>
+
+            <p>
+              Mi camino comenzó en Alemania, donde viví gran parte de mi vida y
+              donde me formé con maestros de gran influencia como Alexander
+              Sanjay Breunlich, Richard Hackenberg y Eva Hager-Forstenlechner.
+            </p>
+
+            <p>
+              También soy profesora de Pilates formada por Davorka
+              Kulenovic-Bischoff en Pilates New York (Stuttgart), integrando un
+              enfoque técnico, preciso y respetuoso con la biomecánica del
+              cuerpo.
+            </p>
+
+            <div class="aboutus_line_wrapper mt-4">
+              <h6 class="mb-3">
+                Integro Hatha Yoga, Yoga Integral, Pilates, Spiraldynamik®, Yin
+                Yoga y Meditación en una práctica adaptada a cada persona.
+              </h6>
+
+              <figure class="mb-0 purple_line">
+                <img
+                  src="/assets/images/aboutus_line.png"
+                  alt=""
+                  class="img-fluid"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR MISSION SECTION -->
+  <section class="mission_section">
+    <div class="container">
+      <div class="mission_box">
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" data-aos="fade-up">
+            <div class="mission_content">
+              <h5>Propósito</h5>
+              <h2>Mi misión</h2>
+              <p>
+                Acompañar a cada persona en el desarrollo de una práctica
+                consciente, técnica y respetuosa que favorezca el equilibrio
+                físico, mental y emocional.
+              </p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.contacto}
+                  class="text-decoration-none read_more_btn"
+                >
+                  Contactar
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <div class="mission_image">
+              <figure class="mb-0">
+                <Image src={mision} alt="Nuestra Misión" class="mision_image" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="mission_right_shape right_shape mb-0">
+        <img
+          src="/assets/images/our_mission_shape.png"
+          alt=""
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <!-- OUR VISION SECTION -->
+  <section class="vision_section">
+    <div class="container">
+      <div class="vision_box">
+        <div class="row">
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <div class="vision_image">
+              <figure class="mb-0">
+                <Image src={vision} alt="Nuestra Visión" class="mision_image" />
+              </figure>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12" data-aos="fade-up">
+            <div class="vision_content">
+              <h5>Enfoque</h5>
+              <h2>Mi visión</h2>
+              <p>
+                Entender el Yoga y el Pilates como herramientas de
+                transformación y autoconocimiento, integrando tradición,
+                precisión técnica y atención plena.
+              </p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.contacto}
+                  class="text-decoration-none read_more_btn"
+                >
+                  Reservar sesión
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="vision_left_shape left_shape mb-0">
+        <img
+          src="/assets/images/our_vision_shape.png"
+          alt=""
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .img-about {
+    width: 90%;
+    height: auto;
+
+    border-top-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+  }
+
+  .mision_image {
+    width: 100%;
+    height: auto;
+
+    border-top-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+  }
+</style>

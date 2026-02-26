@@ -1,0 +1,392 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../layouts/Header.astro";
+import { Image } from "astro:assets";
+import { routes } from "../config/routes";
+import logo from "../assets/images/logo.png";
+import about1 from "../assets/images/about-1.png";
+import blog1 from "../assets/images/post-blog-1.png";
+import blog2 from "../assets/images/post-blog-2.png";
+import mision from "../assets/images/mision.png";
+import vision from "../assets/images/vision.png";
+import services1 from "../assets/images/services-1.png";
+import services2 from "../assets/images/services-2.png";
+import services3 from "../assets/images/services-3.png";
+import services4 from "../assets/images/services-4.png";
+---
+
+<Layout
+  title="Clases"
+  description="Profesora de Hatha Yoga Holístico Integral y Pilates en Gijón. Formación internacional y enfoque consciente del movimiento."
+>
+  <div class="sub-banner-section">
+    <Header />
+    <!-- SUB BANNER SECTION -->
+    <section class="banner-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="banner-section-content">
+              <h1 data-aos="fade-up">Clases</h1>
+              <p data-aos="fade-right">
+                Más de once años de trayectoria en la enseñanza del Yoga y el
+                movimiento consciente, con formación internacional y una
+                práctica basada en el rigor y la autenticidad.
+              </p>
+              <div class="btn_wrapper">
+                <span class="sub_home_span">Inicio </span>
+                <i class="fa-solid fa-angles-right" aria-hidden="true"></i>
+                <span class="sub_span"> Clases</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="banner_left_top_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_left_bottom_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_top_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_bottom_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section class="aboutus_section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 col-md-6 col-sm-12">
+          <div class="aboutus_image">
+            <figure class="mb-0">
+              <Image
+                src={about1}
+                alt="Profesora de Yoga en Gijón"
+                class="img-about"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 col-sm-12" data-aos="fade-right">
+          <div class="aboutus_content">
+            <h5>Clases</h5>
+            <h2>Práctica consciente adaptada a cada persona</h2>
+
+            <p>
+              Las sesiones combinan técnica, respiración y atención plena,
+              integrando Hatha Yoga, Pilates y trabajo corporal consciente.
+            </p>
+
+            <p>
+              Cada clase está diseñada para fortalecer el cuerpo, mejorar la
+              alineación y desarrollar estabilidad física y mental desde una
+              práctica respetuosa y progresiva.
+            </p>
+
+            <div class="aboutus_line_wrapper">
+              <h6>
+                Trabajo con grupos reducidos y atención individualizada para
+                acompañar el proceso de cada alumno.
+              </h6>
+              <figure class="mb-0 purple_line">
+                <img
+                  src="/assets/images/aboutus_line.png"
+                  alt=""
+                  class="img-fluid"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="our_specialties_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+          <div class="our_specialties_heading_content">
+            <h5>Mi Enfoque</h5>
+            <h2>Por Qué Practicar Conmigo</h2>
+            <p>
+              Trabajo desde una visión integral del movimiento y la conciencia,
+              combinando tradición, técnica y atención individualizada en cada
+              sesión.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12" data-aos="fade-right">
+          <div class="specialties_content_wrapper">
+            <div class="specialties_content s1">
+              <p class="specialties_name">Hatha Yoga Integral</p>
+              <p class="specialties_paragraph">
+                Práctica sólida que integra fuerza, estabilidad y respiración
+                consciente.
+              </p>
+            </div>
+            <div class="specialties_content s2">
+              <p class="specialties_name">Yin Yoga</p>
+              <p class="specialties_paragraph">
+                Trabajo profundo y pausado orientado a la escucha corporal.
+              </p>
+            </div>
+            <div class="specialties_content s3">
+              <p class="specialties_name">Pilates Técnico</p>
+              <p class="specialties_paragraph">
+                Fortalecimiento preciso respetando la biomecánica natural.
+              </p>
+            </div>
+            <div class="specialties_content s4">
+              <p class="specialties_name">Spiraldynamik®</p>
+              <p class="specialties_paragraph">
+                Comprensión anatómica aplicada a la calidad del movimiento.
+              </p>
+            </div>
+            <figure class="specialties_left_line mb-0">
+              <img
+                src="/assets/images/specialties_left_line.png"
+                alt=""
+                class="img-fluid"
+              />
+            </figure>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-6 col-xs-12 d-md-block d-none">
+          <figure class="specialties_image mb-0">
+            <img
+              src="/assets/images/specialties_image.png"
+              alt=""
+              class="img-fluid"
+            />
+          </figure>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12" data-aos="fade-right">
+          <div class="specialties_content_wrapper">
+            <div class="specialties_content specialties_content2 s5">
+              <p class="specialties_name">Meditación</p>
+              <p class="specialties_paragraph">
+                Desarrollo de atención plena y claridad mental.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s6">
+              <p class="specialties_name">Alineación Postural</p>
+              <p class="specialties_paragraph">
+                Mejora consciente de postura y estabilidad corporal.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s7">
+              <p class="specialties_name">Trabajo Individual</p>
+              <p class="specialties_paragraph">
+                Sesiones adaptadas a necesidades y objetivos personales.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s8">
+              <p class="specialties_name">Formación Continua</p>
+              <p class="specialties_paragraph">
+                Actualización constante para ofrecer rigor y calidad.
+              </p>
+            </div>
+            <figure class="specialties_right_line mb-0">
+              <img
+                src="/assets/images/specialties_right_line.png"
+                alt=""
+                class="img-fluid"
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+      <figure class="our_specialties_right_shape right_shape mb-0">
+        <img
+          src="/assets/images/our_specialties_right_shape.png"
+          alt=""
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <!-- Clases Section -->
+  <section class="services_section py-5">
+    <div class="container">
+      <!-- Header -->
+      <div class="row">
+        <div class="col-lg-8 mx-auto text-center">
+          <div class="services_content">
+            <h5>Clases</h5>
+            <h2>Prácticas adaptadas a tu cuerpo y tu momento vital</h2>
+            <p>
+              Cada sesión está diseñada desde un enfoque consciente y técnico,
+              integrando movimiento, respiración y atención plena para acompañar
+              tu proceso personal.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="row g-4 mt-4" data-aos="fade-up">
+        <!-- Hatha -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content h-100">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image
+                  src={services1}
+                  alt="Hatha Yoga"
+                  class="services img-fluid rounded-3"
+                />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion p-3">
+              <h3>Hatha Yoga</h3>
+              <p>
+                Práctica pausada y sostenida que mejora alineación,
+                flexibilidad, fortaleza y regulación del sistema nervioso.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Yin -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content h-100">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image
+                  src={services4}
+                  alt="Yin Yoga"
+                  class="services img-fluid rounded-3"
+                />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion p-3">
+              <h3>Yin Yoga</h3>
+              <p>
+                Práctica meditativa y restaurativa que trabaja tejidos
+                profundos, mejora movilidad y favorece la liberación emocional.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pilates -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content h-100">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image
+                  src={services3}
+                  alt="Pilates"
+                  class="services img-fluid rounded-3"
+                />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion p-3">
+              <h3>Pilates</h3>
+              <p>
+                Trabajo técnico centrado en el core que mejora estabilidad,
+                postura, coordinación y prevención de lesiones.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Meditación -->
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content h-100">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image
+                  src={services2}
+                  alt="Meditación"
+                  class="services img-fluid rounded-3"
+                />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion p-3">
+              <h3>Meditación</h3>
+              <p>
+                Espacio de calma y conexión interior para reducir estrés,
+                regular emociones y cultivar presencia.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .img-about {
+    width: 90%;
+    height: auto;
+
+    border-top-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+  }
+
+  .mision_image {
+    width: 100%;
+    height: auto;
+
+    border-top-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+  }
+
+  .aboutus_content p {
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .aboutus_content h2 {
+    max-width: 520px;
+  }
+
+  .services {
+    width: 90%;
+    height: auto;
+
+    border-top-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+  }
+
+  .services_box_content {
+    border-radius: 16px;
+    transition: all 0.3s ease;
+  }
+
+  .services_box_content:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  }
+</style>

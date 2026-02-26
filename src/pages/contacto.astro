@@ -1,0 +1,230 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../layouts/Header.astro";
+import { Image } from "astro:assets";
+import { routes } from "../config/routes";
+---
+
+<Layout
+  title="Contacto"
+  description="Ponte en contacto con nosotros para cualquier consulta o información sobre nuestras clases de Yoga y Pilates en Gijón."
+>
+  <!-- Benner Hero -->
+  <div class="sub-banner-section">
+    <Header />
+    <!-- SUB BANNER SECTION -->
+    <section class="banner-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="banner-section-content">
+              <h1 data-aos="fade-up">Contacto</h1>
+              <p data-aos="fade-right">
+                Ponte en contacto con nosotros para cualquier consulta o
+                información sobre nuestras clases de Yoga y Pilates en Gijón.
+              </p>
+              <div class="btn_wrapper">
+                <span class="sub_home_span">Inicio </span>
+                <i class="fa-solid fa-angles-right" aria-hidden="true"></i>
+                <span class="sub_span"> Contacto</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="banner_left_top_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_left_bottom_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_top_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_bottom_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <section class="message_section">
+    <div class="container">
+      <div class="row">
+        <!-- FORMULARIO -->
+        <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12" data-aos="fade-up">
+          <div class="message_content">
+            <h5>Contacto</h5>
+            <h2>Reserva tu primera sesión</h2>
+            <p>
+              Si deseas comenzar una práctica adaptada a tu cuerpo y a tu
+              momento vital, ponte en contacto y agenda tu primera sesión.
+            </p>
+
+            <form id="contactpage" method="POST" action="./contact-form.php">
+              <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-6">
+                  <div class="form-group mb-0">
+                    <input
+                      type="text"
+                      name="firstname"
+                      class="form-control"
+                      placeholder="Nombre"
+                    />
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6">
+                  <div class="form-group mb-0">
+                    <input
+                      type="text"
+                      name="lastname"
+                      class="form-control form_style"
+                      placeholder="Apellidos"
+                    />
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6">
+                  <div class="form-group mb-0">
+                    <input
+                      type="tel"
+                      name="phone"
+                      class="form-control"
+                      placeholder="Teléfono"
+                    />
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6">
+                  <div class="form-group mb-0">
+                    <input
+                      type="email"
+                      name="emailaddress"
+                      class="form-control form_style"
+                      placeholder="Correo electrónico"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-lg-12">
+                  <div class="form-group mb-0">
+                    <textarea
+                      rows="4"
+                      name="msg"
+                      class="form-control"
+                      placeholder="Cuéntame qué te gustaría trabajar o cuáles son tus objetivos"
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="btn_wrapper">
+                <button type="submit" name="get_started" class="get_started">
+                  Enviar mensaje
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- INFO LATERAL -->
+        <div
+          class="col-lg-4 col-md-4 col-sm-12 col-xs-12"
+          data-aos="fade-right"
+        >
+          <div class="row">
+            <!-- Ubicación -->
+            <div class="col-lg-12">
+              <div class="box box_padding">
+                <div class="box_image_content">
+                  <figure class="mb-0">
+                    <img
+                      src="./assets/images/contact_location.png"
+                      alt="Ubicación"
+                      class="img-fluid"
+                    />
+                  </figure>
+                </div>
+                <div class="box_wrapper">
+                  <h3>Ubicación</h3>
+                  <p class="mb-0">Gijón, Asturias</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Teléfono -->
+            <div class="col-lg-12">
+              <div class="box">
+                <div class="box_image_content">
+                  <figure class="mb-0">
+                    <img
+                      src="./assets/images/contact_phone.png"
+                      alt="Teléfono"
+                      class="img-fluid"
+                    />
+                  </figure>
+                </div>
+                <div class="box_wrapper">
+                  <h3>Teléfono</h3>
+                  <p class="mb-0">
+                    <a href="tel:644447924" class="text-decoration-none">
+                      644 447 924
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-lg-12">
+              <div class="box mb-0">
+                <div class="box_image_content">
+                  <figure class="mb-0">
+                    <img
+                      src="./assets/images/contact_mail.png"
+                      alt="Email"
+                      class="img-fluid"
+                    />
+                  </figure>
+                </div>
+                <div class="box_wrapper">
+                  <h3>Email</h3>
+                  <p class="mb-0">
+                    <a
+                      href="mailto:beatrizdinizserna@gmail.com"
+                      class="text-decoration-none"
+                    >
+                      beatrizdinizserna@gmail.com
+                    </a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,202 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+import Header from "../layouts/Header.astro";
+import logo from "../assets/images/blog-1.jpg";
+import logo2 from "../assets/images/blog-2.jpg";
+import logo3 from "../assets/images/blog-3.jpg";
+---
+
+<Layout
+  title="Blog"
+  description="Bienvenido a nuestro blog, donde compartimos artículos, consejos y novedades sobre Yoga, Pilates y bienestar."
+>
+  <div class="sub-banner-section">
+    <Header />
+    <!-- SUB BANNER SECTION -->
+    <section class="banner-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="banner-section-content">
+              <h1 data-aos="fade-up">Blog</h1>
+              <p data-aos="fade-right">
+                Bienvenido a nuestro blog, donde compartimos artículos, consejos
+                y novedades sobre Yoga, Pilates y bienestar.
+              </p>
+              <div class="btn_wrapper">
+                <span class="sub_home_span">Inicio </span>
+                <i class="fa-solid fa-angles-right" aria-hidden="true"></i>
+                <span class="sub_span"> Blog</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figure class="banner_left_top_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_left_bottom_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_top_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+
+        <figure class="banner_right_bottom_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrapper">
+    <section class="blog-posts">
+      <div class="container">
+        <div class="row">
+          <div id="blog" class="col-xl-12">
+            <!-- Post 1 -->
+            <div class="float-left w-100 post-item border mb-4">
+              <div class="post-item-wrap position-relative">
+                <div class="post-image">
+                  <a href="#">
+                    <Image
+                      src={logo}
+                      alt="Hatha Yoga y sistema nervioso"
+                    />
+                  </a>
+                  <span class="post-meta-category">
+                    <a href="#">Yoga</a>
+                  </span>
+                </div>
+
+                <div class="post-item-description">
+                  <span class="post-meta-date">
+                    <i class="fa fa-calendar-o"></i>Mar 12, 2026
+                  </span>
+
+                  <h2>
+                    <a href="#">Cómo el Hatha Yoga regula el sistema nervioso</a
+                    >
+                  </h2>
+
+                  <p>
+                    Una práctica pausada y consciente puede mejorar la
+                    respiración, reducir el estrés y favorecer el equilibrio
+                    físico y mental.
+                  </p>
+
+                  <a href="single-post.html" class="item-link">
+                    Leer más <i class="fa fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="float-left w-100 post-item border mb-4">
+              <div class="post-item-wrap position-relative">
+                <div class="post-image">
+                  <a href="#">
+                    <Image
+                      src={logo2}
+                      alt="Pilates y postura"
+                    />
+                  </a>
+                  <span class="post-meta-category">
+                    <a href="#">Pilates</a>
+                  </span>
+                </div>
+
+                <div class="post-item-description">
+                  <span class="post-meta-date">
+                    <i class="fa fa-calendar-o"></i>Feb 25, 2026
+                  </span>
+
+                  <h2>
+                    <a href="#"
+                      >La importancia del core en la estabilidad corporal</a
+                    >
+                  </h2>
+
+                  <p>
+                    El fortalecimiento profundo mejora la postura, previene
+                    lesiones y optimiza la calidad del movimiento diario.
+                  </p>
+
+                  <a href="single-post.html" class="item-link">
+                    Leer más <i class="fa fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Post 3 -->
+            <div class="float-left w-100 post-item border mb-4">
+              <div class="post-item-wrap position-relative">
+                <div class="post-image">
+                  <a href="#">
+                    <Image
+                      src={logo3}
+                      alt="Meditación y atención plena"
+                    />
+                  </a>
+                  <span class="post-meta-category">
+                    <a href="#">Meditación</a>
+                  </span>
+                </div>
+
+                <div class="post-item-description">
+                  <span class="post-meta-date">
+                    <i class="fa fa-calendar-o"></i>Ene 30, 2026
+                  </span>
+
+                  <h2>
+                    <a href="#">Atención plena en la vida cotidiana</a>
+                  </h2>
+
+                  <p>
+                    Integrar la respiración consciente en tu día a día mejora la
+                    claridad mental y reduce la tensión acumulada.
+                  </p>
+
+                  <a href="single-post.html" class="item-link">
+                    Leer más <i class="fa fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<style>
+  .post-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+ 
+</style>

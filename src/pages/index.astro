@@ -1,0 +1,538 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../layouts/Header.astro";
+
+import { routes } from "../config/routes";
+import { Image } from "astro:assets";
+import bannerImage from "../assets/images/banner-home.png";
+import services1 from "../assets/images/services-1.png";
+import services2 from "../assets/images/services-2.png";
+import services3 from "../assets/images/services-3.png";
+import services4 from "../assets/images/services-4.png";
+import about1 from "../assets/images/about-1.png";
+import blog1 from "../assets/images/post-blog-1.png";
+import blog2 from "../assets/images/post-blog-2.png";
+---
+
+<Layout
+  title="Inicio"
+  description="Acompañamiento profesional en Yoga y Pilates para desarrollar equilibrio, fuerza y conciencia corporal desde una práctica respetuosa y adaptada."
+>
+  <div class="banner-section-outer">
+    <Header />
+    <!-- SOCIAL ICONS -->
+    <div class="left_icons float-left d-table" data-aos="fade-down">
+      <div class="icon_content d-table-cell align-middle">
+        <ul class="list-unstyled p-0 m-0">
+          <li>
+            <a href="#"
+              ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a
+            >
+          </li>
+          <li>
+            <a href="#"
+              ><i class="fa-brands fa-twitter" aria-hidden="true"></i></a
+            >
+          </li>
+          <li>
+            <a href="#"
+              ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+    <!-- BANNER SECTION -->
+    <section class="banner-section">
+      <div class="container-fluid">
+        <div class="row" data-aos="fade-up">
+          <div
+            class="col-lg-6 col-md-6 col-sm-12 col-xs-12 text-md-left text-center"
+          >
+            <div class="banner-section-content">
+              <p class="subtitle font-weight-bold">
+                Yoga & Movimiento Consciente
+              </p>
+              <h1 data-aos="fade-up">
+                Bienestar a tu ritmo, en tu espacio con Yoga Gijón
+              </h1>
+              <p data-aos="fade-right">
+                Acompañamiento profesional en Yoga y Pilates para desarrollar
+                equilibrio, fuerza y conciencia corporal desde una práctica
+                respetuosa y adaptada.
+              </p>
+              <div class="btn_wrapper" data-aos="fade-up">
+                <a
+                  class="text-decoration-none getstarted_btn"
+                  href={routes.clases}>Reserva tu Clase</a
+                >
+              </div>
+              <a
+                class="top-btn"
+                href={routes.home}
+                aria-label="Ir al inicio de la página"
+              >
+                <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+            <div class="banner-section-image">
+              <figure class="mb-0">
+                <Image src={bannerImage} alt="Banner Home" />
+              </figure>
+            </div>
+          </div>
+        </div>
+        <figure class="banner_left_top_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+        <figure class="banner_left_bottom_shape left_shape mb-0">
+          <img
+            src="/assets/images/banner_left_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+        <figure class="banner_right_top_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_top_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+        <figure class="banner_right_bottom_shape right_shape mb-0">
+          <img
+            src="/assets/images/banner_right_bottom_shape.png"
+            alt=""
+            class="img-fluid"
+          />
+        </figure>
+      </div>
+    </section>
+  </div>
+  <!-- Services Section -->
+  <section class="services_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+          <div class="services_content">
+            <p class="subtitle font-weight-bold">Clases y Prácticas</p>
+            <h2>Practica con Presencia en el Momento que lo Necesites</h2>
+            <p>
+              Sesiones diseñadas para fortalecer el cuerpo, equilibrar la mente
+              y desarrollar conciencia corporal mediante una práctica adaptada y
+              profesional.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row" data-aos="fade-up">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image
+                  src={services1}
+                  alt="Hatha Yoga Integral"
+                  class="services"
+                />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion">
+              <h3>Hatha Yoga Integral</h3>
+              <p>
+                Práctica consciente que integra fuerza, respiración y
+                estabilidad.
+              </p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.clases}
+                  class="text-decoration-none"
+                  aria-label="Ver clases"
+                >
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image src={services2} alt="Meditación" class="services" />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion">
+              <h3>Meditación</h3>
+              <p>Espacio para cultivar atención plena y claridad mental.</p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.clases}
+                  class="text-decoration-none"
+                  aria-label="Ver clases de meditación"
+                  ><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image src={services3} alt="Meditación" class="services" />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion">
+              <h3>Pilates Consciente</h3>
+              <p>Fortalecimiento técnico respetando la biomecánica natural.</p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.clases}
+                  class="text-decoration-none"
+                  aria-label="Ver clases de Pilates Consciente"
+                  ><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12">
+          <div class="services_box_content">
+            <div class="services_box_upper_portion">
+              <figure class="mb-0">
+                <Image src={services4} alt="Yin Yoga" class="services" />
+              </figure>
+            </div>
+            <div class="services_box_lower_portion">
+              <h3>Yin Yoga</h3>
+              <p>Práctica pausada orientada a la escucha y profundidad.</p>
+              <div class="btn_wrapper">
+                <a
+                  href={routes.clases}
+                  class="text-decoration-none"
+                  aria-label="Ver clases de Yin Yoga"
+                  ><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figure class="services_left_shape left_shape mb-0">
+        <img
+          src="/assets/images/services_left_shape.png"
+          alt=""
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <section class="aboutus_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+          <div class="aboutus_image">
+            <figure class="mb-0">
+              <Image
+                src={about1}
+                alt="Sobre mí - Yoga Gijón"
+                class="img-about"
+              />
+            </figure>
+          </div>
+          <figure class="aboutus_top_shape left_shape mb-0">
+            <img
+              src="/assets/images/aboutus_top_shape.png"
+              alt=""
+              class="img-fluid"
+            />
+          </figure>
+          <figure class="aboutus_bottom_shape left_shape mb-0">
+            <img
+              src="/assets/images/aboutus_bottom_shape.png"
+              alt=""
+              class="img-fluid"
+            />
+          </figure>
+        </div>
+        <div
+          class="col-lg-5 col-md-5 col-sm-12 col-xs-12"
+          data-aos="fade-right"
+        >
+          <div class="aboutus_content">
+            <p class="subtitle font-weight-bold">Sobre mí</p>
+            <h2>Un Camino de Formación y Transformación</h2>
+            <p>
+              Más de once años de experiencia en la enseñanza del Yoga, con
+              formación en Alemania junto a maestros que marcaron profundamente
+              mi desarrollo profesional.
+            </p>
+            <div class="aboutus_line_wrapper">
+              <p class="highlight-text">
+                Integro Hatha Yoga, Yoga Integral, Pilates y Meditación desde un
+                enfoque técnico, consciente y respetuoso con cada proceso
+                individual.
+              </p>
+              <figure class="mb-0 purple_line">
+                <img
+                  src="/assets/images/aboutus_line.png"
+                  alt=""
+                  class="img-fluid"
+                />
+              </figure>
+            </div>
+            <div class="btn_wrapper">
+              <a
+                href={routes.nosotros}
+                class="text-decoration-none get_started_btn">Conoce Más</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="our_specialties_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+          <div class="our_specialties_heading_content">
+            <p class="subtitle font-weight-bold">Mi Enfoque</p>
+            <h2>Por Qué Practicar Conmigo</h2>
+            <p>
+              Trabajo desde una visión integral del movimiento y la conciencia,
+              combinando tradición, técnica y atención individualizada en cada
+              sesión.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12" data-aos="fade-right">
+          <div class="specialties_content_wrapper">
+            <div class="specialties_content s1">
+              <p class="specialties_name">Hatha Yoga Integral</p>
+              <p class="specialties_paragraph">
+                Práctica sólida que integra fuerza, estabilidad y respiración
+                consciente.
+              </p>
+            </div>
+            <div class="specialties_content s2">
+              <p class="specialties_name">Yin Yoga</p>
+              <p class="specialties_paragraph">
+                Trabajo profundo y pausado orientado a la escucha corporal.
+              </p>
+            </div>
+            <div class="specialties_content s3">
+              <p class="specialties_name">Pilates Técnico</p>
+              <p class="specialties_paragraph">
+                Fortalecimiento preciso respetando la biomecánica natural.
+              </p>
+            </div>
+            <div class="specialties_content s4">
+              <p class="specialties_name">Spiraldynamik®</p>
+              <p class="specialties_paragraph">
+                Comprensión anatómica aplicada a la calidad del movimiento.
+              </p>
+            </div>
+            <figure class="specialties_left_line mb-0">
+              <img
+                src="/assets/images/specialties_left_line.png"
+                alt=""
+                class="img-fluid"
+              />
+            </figure>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-4 col-sm-6 col-xs-12 d-md-block d-none">
+          <figure class="specialties_image mb-0">
+            <img
+              src="/assets/images/specialties_image.png"
+              alt=""
+              class="img-fluid"
+            />
+          </figure>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12" data-aos="fade-right">
+          <div class="specialties_content_wrapper">
+            <div class="specialties_content specialties_content2 s5">
+              <p class="specialties_name">Meditación</p>
+              <p class="specialties_paragraph">
+                Desarrollo de atención plena y claridad mental.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s6">
+              <p class="specialties_name">Alineación Postural</p>
+              <p class="specialties_paragraph">
+                Mejora consciente de postura y estabilidad corporal.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s7">
+              <p class="specialties_name">Trabajo Individual</p>
+              <p class="specialties_paragraph">
+                Sesiones adaptadas a necesidades y objetivos personales.
+              </p>
+            </div>
+            <div class="specialties_content specialties_content2 s8">
+              <p class="specialties_name">Formación Continua</p>
+              <p class="specialties_paragraph">
+                Actualización constante para ofrecer rigor y calidad.
+              </p>
+            </div>
+            <figure class="specialties_right_line mb-0">
+              <img
+                src="/assets/images/specialties_right_line.png"
+                alt=""
+                class="img-fluid"
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+      <figure class="our_specialties_right_shape right_shape mb-0">
+        <img
+          src="/assets/images/our_specialties_right_shape.png"
+          alt=""
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <!-- BLOG POSTS SECTION -->
+  <section class="blog_posts_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+          <div class="blog_posts_content">
+            <p class="subtitle font-weight-bold">Artículos</p>
+            <h2>Reflexiones y Práctica Consciente</h2>
+            <p>
+              Espacio dedicado a compartir conocimientos sobre Yoga, movimiento
+              consciente y bienestar integral desde una mirada rigurosa y
+              accesible.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" data-aos="fade-up">
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+          <div class="blog_posts_image position-relative">
+            <figure class="mb-0">
+              <Image
+                src={blog1}
+                alt="La importancia de la alineación y la conciencia corporal en Pilates"
+                class="blog"
+              />
+            </figure>
+            <div class="blog_posts_image_content">
+              <span>YOGA</span>
+              <h4>
+                El impacto del Yoga en la salud mental y la regulación del
+                estrés
+              </h4>
+              <div class="icon_wrapper">
+                <a
+                  href="./single-post.html"
+                  class="text-decoration-none"
+                  aria-label="Leer artículo sobre el impacto del Yoga en la salud mental y la regulación del estrés"
+                >
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+          <div class="blog_posts_image position-relative">
+            <figure class="mb-0">
+              <Image
+                src={blog2}
+                alt="La importancia de la alineación y la conciencia corporal en Pilates"
+                class="blog"
+              />
+            </figure>
+            <div class="blog_posts_image_content">
+              <span>MOVIMIENTO</span>
+              <h4>
+                La importancia de la alineación y la conciencia corporal en
+                Pilates
+              </h4>
+              <div class="icon_wrapper">
+                <a
+                  href="./single-post.html"
+                  class="text-decoration-none"
+                  aria-label="Leer artículo sobre la importancia de la alineación y la conciencia corporal en Pilates"
+                >
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="btn_wrapper">
+        <a
+          href={routes.blog}
+          class="text-decoration-none view_blog"
+          aria-label="Ver todos los artículos"
+        >
+          Ver Todos los Artículos
+        </a>
+      </div>
+
+      <figure class="blog_posts_left_shape left_shape mb-0">
+        <img
+          src="/assets/images/blog_posts_left_shape.png"
+          alt="Forma decorativa izquierda de la sección de artículos"
+          class="img-fluid"
+        />
+      </figure>
+      <figure class="blog_posts_right_shape right_shape mb-0">
+        <img
+          src="/assets/images/blog_posts_right_shape.png"
+          alt="Forma decorativa derecha de la sección de artículos"
+          class="img-fluid"
+        />
+      </figure>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .services {
+    width: 90%;
+    height: auto;
+
+    border-top-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+  }
+  .img-about {
+    width: 90%;
+    height: auto;
+
+    border-top-left-radius: 250px;
+    border-bottom-right-radius: 250px;
+  }
+
+  .blog {
+    width: 100%;
+    height: auto;
+
+    border-top-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+  }
+  
+</style>

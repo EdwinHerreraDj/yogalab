@@ -1,0 +1,192 @@
+---
+import { Image } from "astro:assets";
+import { routes } from "../config/routes";
+import logo from "../assets/images/logo.png";
+import logoUnion from "../assets/images/Union_Europea.jpg";
+import logoPlanResilencia from "../assets/images/Resiliencia.png";
+---
+
+<div>
+  <section class="subscribe_section">
+    <div class="container">
+      <div class="subscribe_background_image">
+        <div class="row">
+          <div
+            class="col-lg-7 col-md-7 col-sm-6 col-xs-12"
+            data-aos="fade-right"
+          >
+            <div class="subscribe_content">
+              <h5>Newsletter</h5>
+              <h2 class="title-newsletter">Recibe contenido sobre Yoga y bienestar</h2>
+              <form method="POST">
+                <div class="form-row">
+                  <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                    <input
+                      type="email"
+                      name="email"
+                      id="emailadd"
+                      class="form-control"
+                      placeholder="Introduce tu correo electrónico"
+                    />
+                    <button type="submit" name="btnsubmit" id="submitbutton">
+                      Suscribirme
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-5 col-md-5 col-sm-6 col-xs-12">
+            <figure class="subscribe_image mb-0">
+              <img src="/assets/images/subscribe_image.png" alt="" />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="footer-section" id="footer_section">
+    <div class="container">
+      <div class="middle-portion">
+        <div class="row">
+          <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 d-lg-block d-none">
+            <div class="footer_logo">
+              <a href={routes.home} class="text-decoration-none">
+                <figure class="mb-0">
+                  <Image src={logo} alt="Yoga en Gijón" class="logo" />
+                </figure>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
+            <div class="about_col">
+              <h4>Sobre mí</h4>
+              <ul class="list-unstyled">
+                <li>
+                  <p>
+                    Profesora de Hatha Yoga Holístico Integral y Pilates con más
+                    de once años de trayectoria y formación internacional en
+                    Alemania.
+                  </p>
+                </li>
+                <li class="icons">
+                  <a href="#" aria-label="Enlace a Facebook de Yoga en Gijón"
+                    ><i class="fa-brands fa-facebook-f" aria-hidden="true"
+                    ></i></a
+                  >
+                </li>
+                <li class="icons">
+                  <a href="#" aria-label="Enlace a Instagram de Yoga en Gijón"
+                    ><i class="fa-brands fa-instagram" aria-hidden="true"
+                    ></i></a
+                  >
+                </li>
+                <li class="icons">
+                  <a href="#" aria-label="Enlace a LinkedIn de Yoga en Gijón"
+                    ><i class="fa-brands fa-linkedin-in mr-0" aria-hidden="true"
+                    ></i></a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 alingn-items-center">
+            <div class="links_col">
+              <h4>Pagina <br />financiada</h4>
+              <ul class="list-unstyled">
+                <li>
+                  <Image
+                    src={logoUnion}
+                    alt="Logo-f Unión Europea"
+                    class="logo-f"
+                  />
+                </li>
+                <li>
+                  <Image
+                    src={logoPlanResilencia}
+                    alt="Logo-f Plan Resiliencia"
+                    class="logo-f"
+                  />
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-4 col-sm-6 col-xs-12 d-sm-block d-none">
+            <div class="contact_col">
+              <h4>Contacto</h4>
+              <ul class="list-unstyled">
+                <li class="contact_icons">
+                  <i class="fa-solid fa-phone"></i>
+                  <a href="tel:+34644447924" class="text-decoration-none"
+                    >+34 644 447 924</a
+                  >
+                </li>
+                <li class="contact_icons">
+                  <i class="fa-sharp fa-solid fa-envelope"></i>
+                  <a
+                    href="mailto:beatrizdinizserna@gmail.com"
+                    class="text-decoration-none">beatrizdinizserna@gmail.com</a
+                  >
+                </li>
+                <li class="mb-0">
+                  <i class="fa-solid fa-location-dot location"></i>
+                  <span>Gijón, Asturias, España</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-portion">
+      <div class="copyright col-xl-12">
+        <p>
+          © <span id="currentYear"></span> Yoga en Gijón · Todos los derechos reservados.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer_shape right_shape">
+      <figure class="mb-0">
+        <img src="./assets/images/footer_shape.png" alt="" class="img-fluid" />
+      </figure>
+    </div>
+  </section>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const currentYear = document.getElementById("currentYear");
+
+    if (currentYear) {
+      currentYear.textContent = new Date().getFullYear().toString();
+    }
+  });
+</script>
+
+<style>
+  .logo {
+    background: #efeee9;
+    padding: 10px;
+    border-top-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+
+    max-width: 180px;
+    height: auto;
+  }
+  .logo-f {
+    max-width: 180px;
+    height: auto;
+    background: #efeee9;
+    margin-top: 4px;
+    border-radius: 10px;
+  }
+  .title-newsletter {
+    color: white!important;
+  }
+</style>
