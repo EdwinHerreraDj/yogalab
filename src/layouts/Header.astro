@@ -40,6 +40,12 @@ import logo from "../assets/images/logo.png";
             <li class="nav-item">
               <a class="nav-link" href={routes.blog}>Blog</a>
             </li>
+            <li class="nav-item lang-item">
+              <select class="btn-lang" name="language" id="language-select">
+                <option value="es" selected>ES</option>
+                <option value="en">EN</option>
+              </select>
+            </li>
             <li class="nav-item">
               <a class="nav-link contact_us" href={routes.contacto}>Contáctanos</a
               >
@@ -60,5 +66,111 @@ import logo from "../assets/images/logo.png";
 
     max-width: 180px;
     height: auto;
+  }
+
+  .main_header .container-fluid {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  .main_header .navbar {
+    align-items: center;
+    justify-content: center;
+    gap: 42px;
+  }
+
+  .main_header .navbar-brand {
+    margin-right: 12px;
+  }
+
+  .main_header .navbar-collapse {
+    flex-grow: 0;
+  }
+
+  .main_header .navbar-nav {
+    padding-left: 0;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .main_header .navbar-nav li {
+    margin: 0;
+  }
+
+  /* Estilos para el selector de idioma integrado en el menú */
+  .lang-item {
+    display: flex;
+    align-items: center;
+    margin: 0;
+  }
+
+  .btn-lang {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 18px;
+    font-weight: 400;
+    color: #2f3c2e !important;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%232f3c2e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right center;
+    padding-right: 18px;
+    padding-left: 0;
+    margin-top: 1px;
+    transition: all 0.3s ease-in-out;
+    outline: none;
+  }
+
+  .btn-lang:hover {
+    color: #435241 !important;
+  }
+
+  .main_header .navbar-nav .nav-item .contact_us {
+    padding: 14px 34px;
+    border-radius: 24px;
+    color: #2f3c2e !important;
+    background-color: #efeee9;
+  }
+
+  .main_header .navbar-nav .nav-item .contact_us:hover {
+    background-color: #ffffff;
+    color: #435241 !important;
+  }
+
+  /* En móviles le damos un poco de espacio si es necesario */
+  @media (max-width: 991px) {
+    .main_header .navbar {
+      justify-content: space-between;
+      gap: 0;
+    }
+
+    .main_header .navbar-collapse {
+      flex-grow: 1;
+      margin-top: 16px;
+    }
+
+    .main_header .navbar-nav {
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .btn-lang {
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    .lang-item {
+      margin: 0;
+      padding-left: 0;
+    }
+
+    .main_header .navbar-nav .nav-item .contact_us {
+      padding: 12px 24px;
+    }
   }
 </style>
