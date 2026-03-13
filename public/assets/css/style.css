@@ -175,17 +175,17 @@ p {
     font-size: 18px;
     line-height: 18px;
     font-weight: 400;
-    color: var(--e-global-color-white) !important;
+    color: #2f3c2e !important;
     transition: all 0.3s ease-in-out;
 }
 
 .navbar-nav .nav-item a:hover {
-    color: var(--e-global-color-soft-orange) !important;
+    color: #435241 !important;
     background-color: transparent;
 }
 
 .navbar-nav .active>a {
-    color: var(--e-global-color-soft-orange) !important;
+    color: #435241 !important;
 }
 
 .navbar-nav .dropdown {
@@ -1676,10 +1676,11 @@ textarea {
 
 .sub-banner-section .banner-section h1 {
     margin-bottom: 16px;
+    color: #2f3c2e;
 }
 
 .sub-banner-section .banner-section p {
-    color: var(--e-global-color-white);
+    color: #4b5948;
     padding: 0 260px;
     margin-bottom: 26px;
 }

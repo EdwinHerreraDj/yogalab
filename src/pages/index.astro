@@ -25,17 +25,29 @@ import blog2 from "../assets/images/post-blog-2.png";
       <div class="icon_content d-table-cell align-middle">
         <ul class="list-unstyled p-0 m-0">
           <li>
-            <a href="#"
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook Yoga Gijon"
               ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a
             >
           </li>
           <li>
-            <a href="#"
+            <a
+              href="https://twitter.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Twitter Yoga Gijon"
               ><i class="fa-brands fa-twitter" aria-hidden="true"></i></a
             >
           </li>
           <li>
-            <a href="#"
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn Yoga Gijon"
               ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a
             >
           </li>
@@ -51,15 +63,14 @@ import blog2 from "../assets/images/post-blog-2.png";
           >
             <div class="banner-section-content">
               <p class="subtitle font-weight-bold">
-                Yoga & Movimiento Consciente
+                Yoga · Pilates · Meditación
               </p>
               <h1 data-aos="fade-up">
-                Bienestar a tu ritmo, en tu espacio con Yoga Gijón
+                Cuerpo en movimiento, mente en calma
               </h1>
               <p data-aos="fade-right">
-                Acompañamiento profesional en Yoga y Pilates para desarrollar
-                equilibrio, fuerza y conciencia corporal desde una práctica
-                respetuosa y adaptada.
+                Activa tu fuerza, encuentra tu equilibrio y reconecta con tu
+                cuerpo a través de una práctica consciente adaptada a ti.
               </p>
               <div class="btn_wrapper" data-aos="fade-up">
                 <a
@@ -534,5 +545,49 @@ import blog2 from "../assets/images/post-blog-2.png";
     border-top-left-radius: 80px;
     border-bottom-right-radius: 80px;
   }
-  
+
+  .blog_posts_image_content {
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0.3) 70%,
+      transparent 100%
+    );
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 30px 40px 22px;
+    border-bottom-right-radius: 80px;
+  }
+
+  .blog_posts_image_content h4 {
+    color: var(--e-global-color-white) !important;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+  }
+
+  .blog_posts_image_content span {
+    color: var(--e-global-color-white) !important;
+  }
+
+  .blog_posts_image_content i {
+    color: var(--e-global-color-white) !important;
+  }
+
+  .banner-section-content .subtitle,
+  .banner-section-content h1 {
+    background: transparent;
+  }
+
+  .banner-section-content .subtitle {
+    color: #435241 !important;
+    font-weight: 700;
+  }
+
+  .banner-section-content h1 {
+    color: #2f3c2e !important;
+  }
+
+  .banner-section-content p[data-aos="fade-right"] {
+    color: #4d5b4a !important;
+  }
 </style>
